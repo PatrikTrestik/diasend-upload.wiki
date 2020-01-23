@@ -2,4 +2,4 @@
 Base url https://api.diasend.com/1/
 
 # API
-see diasend-api.yaml
+see [OpenAPI](/master/doc/diasend-api/DiasendAPI-1.0.0.yaml)
